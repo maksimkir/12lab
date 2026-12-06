@@ -9,7 +9,7 @@ Pawly — односторінковий застосунок притулку. 
 - зберегти тварин в обране;
 - подати заявку на адопцію й керувати своїми заявками.
 
-**Демо:** https://maksimkir.github.io/lab12/
+**Демо:** https://maksimkir.github.io/12lab/
 
 Інтерфейс зроблено **mobile first**:
 - на телефоні є нижня панель вкладок, sticky-кнопка «Подати заявку», фото можна гортати свайпом, а фільтри згортаються;
@@ -202,7 +202,7 @@ PetsPage / PetGrid / PetCard
 
 GitHub Actions (`.github/workflows/deploy.yml`) на кожен push у `main`:
 1. Встановлює залежності, запускає `lint`, `test`, `build`. Під час збірки `BASE_PATH=/<repo>/`, і router бере `basename` з `import.meta.env.BASE_URL`.
-2. Копіює `index.html` у `404.html`, щоб пряме відкриття `/lab12/pets/dog-1` працювало на GitHub Pages.
+2. Копіює `index.html` у `404.html`, щоб пряме відкриття `/12lab/pets/dog-1` працювало на GitHub Pages.
 3. Публікує `dist` через `actions/deploy-pages`.
 
 Одноразове налаштування:
